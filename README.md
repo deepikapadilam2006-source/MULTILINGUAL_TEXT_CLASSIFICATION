@@ -1,3 +1,7 @@
+
+## 🚀 Run Project in Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/deepikapadilam2006-source/MULTILINGUAL_TEXT_CLASSIFICATION/blob/main/MULTILINGUAL_TEXT_CLASSIFICATION.ipynb)
 # 🌍 MULTILINGUAL TEXT CLASSIFICATION
 
 ## Multilingual Text Classification Using Transformers
